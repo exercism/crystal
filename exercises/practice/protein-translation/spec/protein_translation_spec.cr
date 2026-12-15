@@ -110,7 +110,7 @@ describe "ProteinTranslation" do
     ProteinTranslation.proteins("AUGAUG").should eq(["Methionine", "Methionine"] of String)
   end
 
-  pending "Unknown amino acids, not part of a codon, can't translate" do
+  pending "Unknown nucleotides, not part of a codon, can't translate" do
     expect_raises(ArgumentError) do
       ProteinTranslation.proteins("XYZ")
     end

@@ -1,5 +1,7 @@
 {
-  "authors": ["meatball133"],
+  "authors": [
+    "meatball133"
+  ],
   "files": {
     "solution": [
       "src/intergalactic_transmission.cr"
@@ -11,7 +13,7 @@
       ".meta/src/example.cr"
     ]
   },
-  "blurb": "Add parity bits to a message for transmission",
+  "blurb": "Add parity bits to a message for transmission.",
   "source": "Kah Goh",
   "source_url": "https://github.com/exercism/problem-specifications/pull/2543"
 }

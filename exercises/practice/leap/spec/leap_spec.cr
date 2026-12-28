@@ -8,15 +8,15 @@ struct Time
 end
 
 describe "Leap" do
-  it "year not divisible by 4 in common year" do
+  it "year not divisible by 4 is not a leap year" do
     Year.leap?(2015).should be_false
   end
 
-  pending "year divisible by 2, not divisible by 4 in common year" do
+  pending "year divisible by 2, not divisible by 4 is not a leap year" do
     Year.leap?(1970).should be_false
   end
 
-  pending "year divisible by 4, not divisible by 100 in leap year" do
+  pending "year divisible by 4, not divisible by 100 is a leap year" do
     Year.leap?(1996).should be_true
   end
 
@@ -24,7 +24,7 @@ describe "Leap" do
     Year.leap?(1960).should be_true
   end
 
-  pending "year divisible by 100, not divisible by 400 in common year" do
+  pending "year divisible by 100, not divisible by 400 is not a leap year" do
     Year.leap?(2100).should be_false
   end
 
@@ -32,7 +32,7 @@ describe "Leap" do
     Year.leap?(1900).should be_false
   end
 
-  pending "year divisible by 400 is leap year" do
+  pending "year divisible by 400 is a leap year" do
     Year.leap?(2000).should be_true
   end
 
@@ -40,7 +40,7 @@ describe "Leap" do
     Year.leap?(2400).should be_true
   end
 
-  pending "year divisible by 200, not divisible by 400 in common year" do
+  pending "year divisible by 200, not divisible by 400 is not a leap year" do
     Year.leap?(1800).should be_false
   end
 end

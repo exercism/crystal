@@ -2,15 +2,15 @@ require "spec"
 require "../src/*"
 
 describe "IsbnVerifier" do
-  it "valid isbn" do
+  it "valid ISBN" do
     IsbnVerifier.valid?("3-598-21508-8").should eq(true)
   end
 
-  pending "invalid isbn check digit" do
+  pending "invalid ISBN check digit" do
     IsbnVerifier.valid?("3-598-21508-9").should eq(false)
   end
 
-  pending "valid isbn with a check digit of 10" do
+  pending "valid ISBN with a check digit of 10" do
     IsbnVerifier.valid?("3-598-21507-X").should eq(true)
   end
 
@@ -18,11 +18,11 @@ describe "IsbnVerifier" do
     IsbnVerifier.valid?("3-598-21507-A").should eq(false)
   end
 
-  pending "invalid check digit in isbn is not treated as zero" do
+  pending "invalid check digit in ISBN is not treated as zero" do
     IsbnVerifier.valid?("4-598-21507-B").should eq(false)
   end
 
-  pending "invalid character in isbn is not treated as zero" do
+  pending "invalid character in ISBN is not treated as zero" do
     IsbnVerifier.valid?("3-598-P1581-X").should eq(false)
   end
 
@@ -38,27 +38,27 @@ describe "IsbnVerifier" do
     IsbnVerifier.valid?("3-598-2X507-5").should eq(false)
   end
 
-  pending "valid isbn without separating dashes" do
+  pending "valid ISBN without separating dashes" do
     IsbnVerifier.valid?("3598215088").should eq(true)
   end
 
-  pending "isbn without separating dashes and X as check digit" do
+  pending "ISBN without separating dashes and X as check digit" do
     IsbnVerifier.valid?("359821507X").should eq(true)
   end
 
-  pending "isbn without check digit and dashes" do
+  pending "ISBN without check digit and dashes" do
     IsbnVerifier.valid?("359821507").should eq(false)
   end
 
-  pending "too long isbn and no dashes" do
+  pending "too long ISBN and no dashes" do
     IsbnVerifier.valid?("3598215078X").should eq(false)
   end
 
-  pending "too short isbn" do
+  pending "too short ISBN" do
     IsbnVerifier.valid?("00").should eq(false)
   end
 
-  pending "isbn without check digit" do
+  pending "ISBN without check digit" do
     IsbnVerifier.valid?("3-598-21507").should eq(false)
   end
 
@@ -66,7 +66,7 @@ describe "IsbnVerifier" do
     IsbnVerifier.valid?("3-598-21515-X").should eq(false)
   end
 
-  pending "empty isbn" do
+  pending "empty ISBN" do
     IsbnVerifier.valid?("").should eq(false)
   end
 
@@ -82,7 +82,7 @@ describe "IsbnVerifier" do
     IsbnVerifier.valid?("3598P215088").should eq(false)
   end
 
-  pending "input is too long but contains a valid isbn" do
+  pending "input is too long but contains a valid ISBN" do
     IsbnVerifier.valid?("98245726788").should eq(false)
   end
 end
